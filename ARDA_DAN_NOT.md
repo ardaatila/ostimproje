@@ -17,3 +17,20 @@ outputs\figures
  Dikkat edilecekler
 • Çoklu işlemde ana işlem + çocuk işlemlerin toplam RAM’i peak_ram_total_mb olarak kaydedilir. Raporda bunu açıkla.
 • Master PNG kayıpsızdır ama kaynak zaten JPEG’dir, JPEG artıkları master’da kalır. Raporda belirt.
+
+------------------------------------------------------------------------
+
+
+"Gün 2-3: align, preprocess, pilot"
+
+(Not: Gönderdiğin 3 madde kod yazma görevi değil, raporda belirteceğin kurallardır—master'a CLAHE uygulanmadı, kaynak JPEG olduğu için JPEG artıkları kalır, ok_unaligned için loader'da only_aligned seçeneği olacak.)
+
+------------------------------------------------------------------------
+
+outputs\figures\elenme_oranlari.png — Rapora Yazabileceğin Bulgular
+
+* Yaş grubu (age_group): En yüksek elenme 0–12 yaş (~%16) ve 66+ yaş (~%12) gruplarında; en düşük elenme ise 36–50 yaş (~%4,5) grubunda. (Klasik Haar cascade yetişkin yüzlerinde daha iyi çalışıyor, bebek/çocuk ve yaşlı yüz hatlarında daha fazla kaçırıyor — sorumlu yapay zekâ bölümü için çok net bir bulgu.)
+
+* Cinsiyet (gender): İki grupta da elenme oranı birbirine çok yakın (~%8,2 vs ~%9,0), belirgin bir yanlılık yok.
+
+* Part: part1 (~%10) > part2 (~%7,7) > part3 (~%7,0).
