@@ -1,3 +1,10 @@
+README.md'ye en başından beri ne yazmam gerekiyorsa yazmadım. yazmam belirtmem gereken şeylerin hepsini kopyala yapıştır şeklinde yaz. belirtilmesi gereken bilgilerin nerede bulunduklarını da yaz iletiyim ona göre eklersin. 
+
+Drive'a yüklenen zipler README'ye eklenecek.
+
+
+
+
 data\interim\sheet_master.jpg
 
 23.770 görüntüyü baştan koşmana gerek yok. %98 elle doğruluk oranı klasik Haar cascade için gayet yüksek ve tam da raporda / sunumda göstermek için altın değerinde bir bulgu.
@@ -34,3 +41,5 @@ outputs\figures\elenme_oranlari.png — Rapora Yazabileceğin Bulgular
 * Cinsiyet (gender): İki grupta da elenme oranı birbirine çok yakın (~%8,2 vs ~%9,0), belirgin bir yanlılık yok.
 
 * Part: part1 (~%10) > part2 (~%7,7) > part3 (~%7,0).
+
+** UTKFace’te kişi kimliği yok, aynı kişinin farklı fotoğrafları farklı kümelere düşebilir. Bunu sınırlılık olarak yaz.
