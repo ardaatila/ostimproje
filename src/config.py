@@ -19,5 +19,7 @@ AGE_BINS = [0, 12, 19, 35, 50, 65, 120]
 AGE_LABELS = ['0-12', '13-19', '20-35', '36-50', '51-65', '66+']
 
 # Başlangıç değerleri. Pilot (Adım 2) sonrası kesinleşir.
-DET = dict(max_side=1000, scale=1.1, min_neighbors=5, min_frac=0.08,
+# DET = dict(max_side=1000, scale=1.1, min_neighbors=5, min_frac=0.08,
+#           min_px=40, lowres_px=64, amb_ratio=0.7, chain=2)
+DET = dict(max_side=1000, scale=1.1, min_neighbors=6, min_frac=0.05,
            min_px=40, lowres_px=64, amb_ratio=0.7, chain=2)

@@ -1,0 +1,29 @@
+{
+  "system": {
+    "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+    "cores_physical": 6,
+    "cores_logical": 12,
+    "ram_gb": 15.8,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.14",
+    "opencv": "4.14.0"
+  },
+  "workers": 4,
+  "n": 23770,
+  "total_s": 570.27,
+  "img_per_s": 41.68,
+  "peak_ram_total_mb": 1166.8,
+  "status_counts": {
+    "ok_aligned": 17567,
+    "ok_unaligned": 4153,
+    "skipped_no_face": 1733,
+    "skipped_multi_face": 317
+  },
+  "stage_mean_ms": {
+    "t_read": 7.21,
+    "t_face": 71.19,
+    "t_eyes": 10.87,
+    "t_warp": 2.44,
+    "t_write": 4.91
+  }
+}
