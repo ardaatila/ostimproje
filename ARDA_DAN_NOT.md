@@ -2,6 +2,8 @@ README.md'ye en başından beri ne yazmam gerekiyorsa yazmadım. yazmam belirtme
 
 Drive'a yüklenen zipler README'ye eklenecek.
 
+zipleri sil
+
 
 
 
