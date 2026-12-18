@@ -1,0 +1,25 @@
+{
+  "system": {
+    "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+    "cores_physical": 6,
+    "cores_logical": 12,
+    "ram_gb": 15.8,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.14",
+    "opencv": "5.1.0"
+  },
+  "n_files": 24106,
+  "n_valid": 23770,
+  "n_bad": 336,
+  "stages": {
+    "baslik+verify": {
+      "total_s": 107.318,
+      "mean_ms": 4.453
+    },
+    "md5": {
+      "total_s": 5.78,
+      "mean_ms": 0.24
+    }
+  },
+  "peak_ram_mb": 138.1
+}
